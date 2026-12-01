@@ -1,4 +1,4 @@
-/* Joshua Ross Spence · joshuaspence.org */
+/* Joshua Spence · joshuaspence.org */
 
 document.documentElement.classList.add('js');
 
