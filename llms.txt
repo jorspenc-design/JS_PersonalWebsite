@@ -6,7 +6,7 @@
 - [About Joshua](https://joshuaspence.org/about.html): Background in pastoral ministry and executive leadership (COO and CEO roles in for-profit and nonprofit organizations), an MA in Theological Studies from Asbury Theological Seminary, and fourteen years across business and ministry administration.
 
 ## Essays
-- [The Roman Road](https://joshuaspence.org/roman-road.html): On AI, the church, and the infrastructure of mission. Rome built roads for legions and trade, and the gospel used them anyway; AI may be this generation's road.
+- [The Roman Road](https://joshuaspence.co/essays/the-roman-road/): On AI, the church, and the infrastructure of mission. Rome built roads for legions and trade, and the gospel used them anyway; AI may be this generation's road.
 - [When Christ Leaves the Pulpit](https://joshuaspence.org/when-christ-leaves-the-pulpit.html): On the theological and pastoral failure underneath the current crisis in the church.
 - [All writing](https://joshuaspence.org/writing.html)
 
